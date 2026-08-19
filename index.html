@@ -1,179 +1,324 @@
 <!DOCTYPE html>
-<html lang="uk">
 
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>GameZone</title>
-
-    <link rel="stylesheet" href="gamezone.css">
+<html class="scroll-smooth" lang="uk"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Serene Manicures - Мистецтво Ваших Рук</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;500&amp;family=Playfair+Display:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-container-low": "#f5f3f1",
+                    "tertiary": "#5c5d6e",
+                    "outline-variant": "#d2c3c4",
+                    "on-secondary-fixed": "#1b1d0e",
+                    "on-primary": "#ffffff",
+                    "on-tertiary-container": "#616373",
+                    "on-primary-container": "#765e61",
+                    "secondary-container": "#e1e1c9",
+                    "primary-fixed": "#fbdbde",
+                    "surface-bright": "#fbf9f7",
+                    "surface-variant": "#e4e2e0",
+                    "secondary": "#5e604d",
+                    "error": "#ba1a1a",
+                    "secondary-fixed": "#e4e4cc",
+                    "outline": "#807475",
+                    "on-secondary-container": "#636451",
+                    "on-primary-fixed": "#281719",
+                    "on-error-container": "#93000a",
+                    "surface-container-highest": "#e4e2e0",
+                    "on-surface": "#1b1c1b",
+                    "surface-container-high": "#eae8e6",
+                    "inverse-surface": "#30302f",
+                    "error-container": "#ffdad6",
+                    "surface-dim": "#dbdad8",
+                    "on-tertiary-fixed-variant": "#444655",
+                    "background": "#fbf9f7",
+                    "inverse-on-surface": "#f2f0ee",
+                    "on-secondary-fixed-variant": "#474836",
+                    "primary": "#70585b",
+                    "on-surface-variant": "#4f4445",
+                    "surface-container-lowest": "#ffffff",
+                    "tertiary-fixed-dim": "#c5c5d8",
+                    "secondary-fixed-dim": "#c8c8b0",
+                    "tertiary-container": "#e0e0f4",
+                    "on-error": "#ffffff",
+                    "on-primary-fixed-variant": "#574144",
+                    "on-tertiary-fixed": "#191b29",
+                    "primary-fixed-dim": "#debfc2",
+                    "surface": "#fbf9f7",
+                    "surface-tint": "#70585b",
+                    "primary-container": "#fadadd",
+                    "surface-container": "#efedec",
+                    "tertiary-fixed": "#e1e1f5",
+                    "inverse-primary": "#debfc2",
+                    "on-tertiary": "#ffffff",
+                    "on-secondary": "#ffffff",
+                    "on-background": "#1b1c1b"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "spacing": {
+                    "unit": "8px",
+                    "container-max": "1200px",
+                    "section-padding": "120px",
+                    "gutter": "24px",
+                    "margin-mobile": "20px"
+            },
+            "fontFamily": {
+                    "label-caps": [
+                            "DM Sans"
+                    ],
+                    "body-md": [
+                            "DM Sans"
+                    ],
+                    "headline-md": [
+                            "Playfair Display"
+                    ],
+                    "display-lg": [
+                            "Playfair Display"
+                    ],
+                    "body-lg": [
+                            "DM Sans"
+                    ],
+                    "display-lg-mobile": [
+                            "Playfair Display"
+                    ]
+            },
+            "fontSize": {
+                    "label-caps": [
+                            "12px",
+                            {
+                                    "lineHeight": "1.0",
+                                    "letterSpacing": "0.1em",
+                                    "fontWeight": "500"
+                            }
+                    ],
+                    "body-md": [
+                            "16px",
+                            {
+                                    "lineHeight": "1.6",
+                                    "fontWeight": "400"
+                            }
+                    ],
+                    "headline-md": [
+                            "32px",
+                            {
+                                    "lineHeight": "1.3",
+                                    "fontWeight": "400"
+                            }
+                    ],
+                    "display-lg": [
+                            "64px",
+                            {
+                                    "lineHeight": "1.1",
+                                    "letterSpacing": "-0.02em",
+                                    "fontWeight": "400"
+                            }
+                    ],
+                    "body-lg": [
+                            "18px",
+                            {
+                                    "lineHeight": "1.6",
+                                    "letterSpacing": "0.01em",
+                                    "fontWeight": "400"
+                            }
+                    ],
+                    "display-lg-mobile": [
+                            "40px",
+                            {
+                                    "lineHeight": "1.2",
+                                    "fontWeight": "400"
+                            }
+                    ]
+            }
+    },
+        },
+      }
+    </script>
+<style>
+        .glass-nav {
+            backdrop-filter: blur(20px);
+            background-color: rgba(255, 255, 255, 0.4);
+        }
+        .fine-border {
+            border: 1px solid rgba(210, 195, 196, 0.3);
+        }
+    </style>
 </head>
-
-<body>
-
-    <!-- HEADER -->
-    <header class="header">
-
-        <div class="logo">GAMEZONE</div>
-
-        <nav class="nav">
-            <a href="#home">Головна</a>
-            <a href="#benefits">Переваги</a>
-            <a href="#pricing">Тарифи</a>
-            <a href="#contacts">Контакти</a>
-        </nav>
-
-        <a href="#pricing" class="button">Почати</a>
-
-    </header>
-
-
-    <!-- HERO -->
-    <main>
-
-        <section class="hero" id="home">
-
-            <div class="hero-text">
-
-                <h1>
-                    Вийди на новий рівень гри
-                </h1>
-
-                <p>
-                    Аналізуй свої матчі, покращуй навички
-                    та грай впевненіше разом з GAMEZONE.
-                </p>
-
-                <a href="#pricing" class="hero-button">
-                    Почати зараз
+<body class="bg-surface text-on-surface font-body-md antialiased overflow-x-hidden">
+<!-- Header Navigation -->
+<header class="fixed top-0 w-full z-50 glass-nav border-b border-outline-variant/30 flex items-center justify-between px-margin-mobile md:px-section-padding h-20 w-full transition-all duration-300" id="main-header">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-primary cursor-pointer hover:opacity-70 transition-opacity duration-300 md:hidden" data-icon="menu">menu</span>
+<a class="font-headline-md text-headline-md tracking-widest text-primary uppercase" href="#hero">Serene</a>
+</div>
+<nav class="hidden md:flex items-center gap-8">
+<a class="text-primary font-medium font-label-caps text-label-caps uppercase hover:opacity-70 transition-opacity duration-300" href="#hero">Головна</a>
+<a class="text-on-surface-variant font-label-caps text-label-caps uppercase hover:opacity-70 transition-opacity duration-300" href="#services">Послуги</a>
+<a class="text-on-surface-variant font-label-caps text-label-caps uppercase hover:opacity-70 transition-opacity duration-300" href="#gallery">Галерея</a>
+<a class="text-on-surface-variant font-label-caps text-label-caps uppercase hover:opacity-70 transition-opacity duration-300" href="#contact">Контакти</a>
+</nav>
+<a class="hidden md:inline-flex bg-primary text-on-primary font-label-caps text-label-caps px-6 py-3 rounded-DEFAULT uppercase tracking-widest hover:bg-on-primary-fixed-variant transition-colors cursor-pointer" href="#contact">
+            Записатися
+        </a>
+</header>
+<main>
+<!-- Hero Section -->
+<section class="relative min-h-screen flex items-center justify-center pt-20" id="hero">
+<div class="absolute inset-0 z-0">
+<div class="bg-cover bg-center w-full h-full opacity-40" data-alt="A highly detailed, soft-focus editorial photograph of beautifully manicured hands resting on delicate silk fabric. The lighting is high-key, soft, and natural, evoking a premium, ethereal luxury aesthetic. Pastel tones of soft pink, cream, and muted lavender dominate the scene, reflecting a tranquil and sophisticated mood." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBkiKI8Q4VK-Qjd5deEvxAXOmjHzYsboNjeDu_DBiOG_O_nozWB2qtEmoFVlhP_RtaIy8OSuRFMyPcnUTeSgghw6wpppha56TXUoOybqDmVHLazMPkQWKVC21hAMGtfKHZ2KAvwK9y2AlSD6QsoxHTF7jGlS99DYF9ZWea2FaMqOKy-PHa3GO7Wgj8b_9IZoAwnv3maTbqnkiSlP41t1RLzhvsIQQlp-RlcTXeURfZnPevTQ1Sedqrg')"></div>
+<div class="absolute inset-0 bg-gradient-to-b from-surface/30 to-surface"></div>
+</div>
+<div class="relative z-10 max-w-container-max mx-auto px-margin-mobile md:px-section-padding text-center">
+<span class="font-label-caps text-label-caps text-primary tracking-[0.2em] uppercase mb-4 block">Serene Manicures</span>
+<h1 class="font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg text-on-surface mb-6 font-medium">Мистецтво Ваших Рук</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto mb-10">Елегантний манікюр та професійний догляд у затишній атмосфері.</p>
+<a class="inline-flex bg-primary text-on-primary font-label-caps text-label-caps px-8 py-4 rounded-DEFAULT uppercase tracking-widest hover:bg-on-primary-fixed-variant transition-colors cursor-pointer" href="#contact">
+                    Записатися
                 </a>
-
+</div>
+</section>
+<!-- Services Section -->
+<section class="py-section-padding bg-surface-container-low" id="services">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-section-padding">
+<div class="text-center mb-16">
+<span class="font-label-caps text-label-caps text-primary tracking-[0.2em] uppercase mb-2 block">Прайс-лист</span>
+<h2 class="font-headline-md text-headline-md text-on-surface">Наші Послуги</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-x-gutter gap-y-12 max-w-4xl mx-auto">
+<!-- Service 1 -->
+<div class="group flex items-center justify-between border-b fine-border pb-4 hover:border-primary/50 transition-colors">
+<div>
+<h3 class="font-body-lg text-body-lg text-on-surface mb-1">Класичний манікюр</h3>
+<p class="font-body-md text-body-md text-on-surface-variant text-sm">Обрізний або апаратний манікюр без покриття.</p>
+</div>
+<div class="text-right">
+<span class="font-body-lg text-body-lg text-primary block mb-2">400 грн</span>
+<a class="font-label-caps text-label-caps text-primary border border-primary px-3 py-1 rounded-full uppercase hover:bg-primary hover:text-on-primary transition-colors inline-block cursor-pointer" href="#contact">Замовити</a>
+</div>
+</div>
+<!-- Service 2 -->
+<div class="group flex items-center justify-between border-b fine-border pb-4 hover:border-primary/50 transition-colors">
+<div>
+<h3 class="font-body-lg text-body-lg text-on-surface mb-1">Манікюр + Гель-лак</h3>
+<p class="font-body-md text-body-md text-on-surface-variant text-sm">Комплексний догляд з однотонним покриттям.</p>
+</div>
+<div class="text-right">
+<span class="font-body-lg text-body-lg text-primary block mb-2">700 грн</span>
+<a class="font-label-caps text-label-caps text-primary border border-primary px-3 py-1 rounded-full uppercase hover:bg-primary hover:text-on-primary transition-colors inline-block cursor-pointer" href="#contact">Замовити</a>
+</div>
+</div>
+<!-- Service 3 -->
+<div class="group flex items-center justify-between border-b fine-border pb-4 hover:border-primary/50 transition-colors">
+<div>
+<h3 class="font-body-lg text-body-lg text-on-surface mb-1">Нарощування нігтів</h3>
+<p class="font-body-md text-body-md text-on-surface-variant text-sm">Моделювання форми та довжини полігелем.</p>
+</div>
+<div class="text-right">
+<span class="font-body-lg text-body-lg text-primary block mb-2">1200 грн</span>
+<a class="font-label-caps text-label-caps text-primary border border-primary px-3 py-1 rounded-full uppercase hover:bg-primary hover:text-on-primary transition-colors inline-block cursor-pointer" href="#contact">Замовити</a>
+</div>
+</div>
+<!-- Service 4 -->
+<div class="group flex items-center justify-between border-b fine-border pb-4 hover:border-primary/50 transition-colors">
+<div>
+<h3 class="font-body-lg text-body-lg text-on-surface mb-1">Дизайн (1 ніготь)</h3>
+<p class="font-body-md text-body-md text-on-surface-variant text-sm">Френч, стемпінг, ручний розпис або стрази.</p>
+</div>
+<div class="text-right">
+<span class="font-body-lg text-body-lg text-primary block mb-2">від 50 грн</span>
+<a class="font-label-caps text-label-caps text-primary border border-primary px-3 py-1 rounded-full uppercase hover:bg-primary hover:text-on-primary transition-colors inline-block cursor-pointer" href="#contact">Замовити</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Gallery Section -->
+<section class="py-section-padding bg-surface" id="gallery">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-section-padding">
+<div class="text-center mb-16">
+<span class="font-label-caps text-label-caps text-primary tracking-[0.2em] uppercase mb-2 block">Портфоліо</span>
+<h2 class="font-headline-md text-headline-md text-on-surface">Галерея Робіт</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<div class="aspect-[4/5] overflow-hidden rounded-lg bg-surface-container-low">
+<img class="w-full h-full object-cover hover:scale-105 transition-transform duration-700 ease-in-out" data-alt="A minimalist, close-up editorial photograph of a perfectly executed french manicure. The lighting is soft and natural, emphasizing the pristine quality of the nail work. The background is a muted, creamy soft beige, aligning with a high-end, elegant light-mode luxury aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBpQuLVWTpUntCV3VkLQsYWB3M6inRLfK1VzBtMJPN0HSNApQ_0CWCGYK4G33LMPm1uRaKDzwc6MvyR3IxB2dvNrDYLxeZ6uw55hl9G9noaLS5E_uTJqb6y-5YaK3ovKUPMhpPLi7seO0Rqe5W098G7Fada-n2DRf20OJ7ztsLdth5obj3y_jOQ8Gcmf6u11VB4GA5Jowk6sqMYJcuu-u_zEIUlHhN5MdsfStqt9b6Jvs8Dq2DYvy26"/>
+</div>
+<div class="aspect-[4/5] overflow-hidden rounded-lg bg-surface-container-low md:mt-12">
+<img class="w-full h-full object-cover hover:scale-105 transition-transform duration-700 ease-in-out" data-alt="A high-end, soft-focus editorial photograph showcasing an elegant pastel pink manicure with delicate minimalist nail art. The hands are posed gracefully against a soft, muted lavender background. The lighting is ethereal and bright, conveying a sense of premium tranquil beauty." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBLwwgS50-uyaOfWCZszw0zBQZIUoFXzP0dh1DAjqkzXHWXYfpdS80cnkUwFUniXuebFEJOIp5hIYLwCiwjo_RwOKvGFvTN3SvhvhgHYeU4x-kWo28Zl-Ge72zYvUOMw6Mh0lMk4AGhylnN2jXG2kiZYc9jHvkt9AH-pQ6wkHS2gStIsEmzaWkue_eUiYaBgOY_QrkJsZBKO4PsJm0jzKsP46By_qxmWWR6FeChJ_O9CS_knCBvoQ2G"/>
+</div>
+<div class="aspect-[4/5] overflow-hidden rounded-lg bg-surface-container-low">
+<img class="w-full h-full object-cover hover:scale-105 transition-transform duration-700 ease-in-out" data-alt="A sophisticated editorial photograph of a beautiful, clean nude manicure on elegant hands resting gently on a textured, light linen surface. The aesthetic is extremely minimalist, bright, and airy. The color palette revolves around whites, creams, and soft taupes, emphasizing meticulous luxury." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCETp-tKZishK_7JZD0pG-nfWveTU0fw_SUtlX6wD3pGz06lbjKuUgf_15RuVqhdpb3N8BDqUhdpwvgvdeBQe7CoXdOLgbdjdLKg2p7ddSclIOpn7u_1d9nxkezUofDRaR90VuO0QXdmT-dxC7SR_gZKnCJLi-FRooelmWrr7RrAuSM7LgzzmXsc6uwXSXQirsMdQMlizKsOZrzhY503y7nGVDIJXQbRuYAg-8C1Cva7ohWRb28jp3J"/>
+</div>
+</div>
+</div>
+</section>
+<!-- Contact Section -->
+<section class="py-section-padding bg-primary-container relative" id="contact">
+<div class="absolute inset-0 bg-white/20 backdrop-blur-sm z-0"></div>
+<div class="relative z-10 max-w-xl mx-auto px-margin-mobile">
+<div class="bg-surface/90 glass-nav p-8 md:p-12 rounded-xl fine-border shadow-sm">
+<div class="text-center mb-8">
+<h2 class="font-headline-md text-headline-md text-on-surface mb-2">Забронювати візит</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">Залиште свої дані, і ми зв'яжемося з вами для підтвердження часу.</p>
+</div>
+<form class="space-y-6">
+<div>
+<label class="block font-label-caps text-label-caps text-on-surface mb-2 uppercase" for="name">Ваше Ім'я</label>
+<input class="w-full border-b fine-border bg-transparent px-0 py-3 focus:ring-0 focus:border-primary text-on-surface font-body-md outline-none transition-colors" id="name" name="name" placeholder="Введіть ім'я" type="text"/>
+</div>
+<div>
+<label class="block font-label-caps text-label-caps text-on-surface mb-2 uppercase" for="phone">Номер Телефону</label>
+<input class="w-full border-b fine-border bg-transparent px-0 py-3 focus:ring-0 focus:border-primary text-on-surface font-body-md outline-none transition-colors" id="phone" name="phone" placeholder="+38 (000) 000-00-00" type="tel"/>
+</div>
+<div>
+<label class="block font-label-caps text-label-caps text-on-surface mb-2 uppercase" for="service">Бажана Послуга</label>
+<select class="w-full border-b fine-border bg-transparent px-0 py-3 focus:ring-0 focus:border-primary text-on-surface font-body-md outline-none transition-colors" id="service" name="service">
+<option disabled="" selected="" value="">Оберіть послугу...</option>
+<option value="classic">Класичний манікюр</option>
+<option value="gel">Манікюр + Гель-лак</option>
+<option value="extension">Нарощування нігтів</option>
+</select>
+</div>
+<button class="w-full bg-primary text-on-primary font-label-caps text-label-caps py-4 rounded-DEFAULT uppercase tracking-widest hover:bg-on-primary-fixed-variant transition-colors mt-8" type="submit">
+                            Відправити
+                        </button>
+</form>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer Shared Component -->
+<footer class="w-full py-section-padding bg-surface-container-low dark:bg-surface-dim">
+<div class="max-w-container-max mx-auto px-margin-mobile grid grid-cols-1 md:grid-cols-2 gap-gutter items-center">
+<div class="font-headline-md text-headline-md text-primary dark:text-primary-fixed-dim uppercase tracking-widest text-center md:text-left">
+                LUMIÈRE
             </div>
-
-
-            <div class="hero-image">
-                <img src="phantom.png">
+<div class="flex flex-col md:flex-row items-center justify-end gap-6">
+<nav class="flex flex-wrap justify-center gap-6">
+<a class="font-label-caps text-label-caps text-on-tertiary-container dark:text-on-tertiary-fixed-variant hover:text-primary dark:hover:text-primary-fixed-dim transition-colors underline-offset-4 hover:underline" href="#services">Services</a>
+<a class="font-label-caps text-label-caps text-on-tertiary-container dark:text-on-tertiary-fixed-variant hover:text-primary dark:hover:text-primary-fixed-dim transition-colors underline-offset-4 hover:underline" href="#gallery">Gallery</a>
+<a class="font-label-caps text-label-caps text-primary dark:text-primary-fixed-dim transition-colors underline-offset-4 hover:underline" href="#contact">Book Now</a>
+<a class="font-label-caps text-label-caps text-on-tertiary-container dark:text-on-tertiary-fixed-variant hover:text-primary dark:hover:text-primary-fixed-dim transition-colors underline-offset-4 hover:underline" href="#">Contact</a>
+<a class="font-label-caps text-label-caps text-on-tertiary-container dark:text-on-tertiary-fixed-variant hover:text-primary dark:hover:text-primary-fixed-dim transition-colors underline-offset-4 hover:underline" href="#">Privacy</a>
+</nav>
+</div>
+<div class="col-span-1 md:col-span-2 text-center mt-12 font-label-caps text-label-caps text-on-tertiary-container dark:text-on-tertiary-fixed-variant">
+                © 2024 LUMIÈRE BEAUTÉ. ALL RIGHTS RESERVED.
             </div>
-
-        </section>
-
-
-        <!-- BENEFITS -->
-        <section class="benefits" id="benefits">
-
-            <h2>Чому GAMEZONE?</h2>
-
-            <div class="cards">
-
-                <div class="card">
-                    <h3>⚡ Аналіз матчів</h3>
-                    <p>
-                        Знаходь свої помилки та розумій,
-                        як покращити свою гру.
-                    </p>
-                </div>
-
-                <div class="card">
-                    <h3>🎯 Покращення навичок</h3>
-                    <p>
-                        Отримуй конкретні поради
-                        для швидкого прогресу.
-                    </p>
-                </div>
-
-                <div class="card">
-                    <h3>🔥 Більше перемог</h3>
-                    <p>
-                        Грай розумніше та піднімай
-                        свій рейтинг.
-                    </p>
-                </div>
-
-            </div>
-
-        </section>
-
-
-        <!-- PRICING -->
-        <section class="pricing" id="pricing">
-
-            <h2>Обери свій тариф</h2>
-
-            <div class="prices">
-
-                <div class="price-card">
-
-                    <h3>START</h3>
-
-                    <div class="price">
-                        $0
-                    </div>
-
-                    <p>Базовий аналіз матчів</p>
-
-                    <a href="#contacts" class="price-button">
-                        Спробувати
-                    </a>
-
-                </div>
-
-
-                <div class="price-card popular">
-
-                    <h3>PRO</h3>
-
-                    <div class="price">
-                        $9
-                    </div>
-
-                    <p>Повний аналіз та рекомендації</p>
-
-                    <a href="#contacts" class="price-button">
-                        Обрати PRO
-                    </a>
-
-                </div>
-
-
-                <div class="price-card">
-
-                    <h3>ULTRA</h3>
-
-                    <div class="price">
-                        $19
-                    </div>
-
-                    <p>Максимальний рівень аналітики</p>
-
-                    <a href="#contacts" class="price-button">
-                        Обрати ULTRA
-                    </a>
-
-                </div>
-
-            </div>
-
-        </section>
-
-
-        <!-- CONTACTS -->
-        <section class="contacts" id="contacts">
-
-            <h2>Готовий почати?</h2>
-
-            <p>
-                Залиш заявку та отримай доступ до GAMEZONE.
-            </p>
-
-            <a href="mailto:gamezone@example.com" class="hero-button">
-                Написати нам
-            </a>
-
-        </section>
-
-    </main>
-
-</body>
-
-</html>
+</div>
+</footer>
+</body></html>
